@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perspectives</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f3f3f3;
+padding:70px 80px;
+}
+
+/* Title */
+
+.section-title{
+font-size:48px;
+font-weight:600;
+margin-bottom:40px;
+}
+
+/* Cards layout */
+
+.cards{
+display:flex;
+gap:40px;
+}
+
+/* Card */
+
+.card{
+width:25%;
+}
+
+.card-label{
+font-weight:600;
+margin-bottom:15px;
+color:#444;
+}
+
+/* Image Container */
+
+.card-image{
+position:relative;
+height:320px;
+overflow:hidden;
+cursor:pointer;
+}
+
+/* Image */
+
+.card-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.5s ease;
+}
+
+/* Dark overlay */
+
+.card-image::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.35);
+transition:0.4s;
+}
+
+/* Text */
+
+.card-text{
+position:absolute;
+bottom:60px;
+left:20px;
+right:20px;
+color:#fff;
+font-size:22px;
+line-height:1.4;
+font-weight:500;
+z-index:2;
+}
+
+/* Explore More */
+
+.explore{
+position:absolute;
+bottom:20px;
+left:20px;
+color:#fff;
+font-size:14px;
+font-weight:600;
+letter-spacing:1px;
+opacity:0;
+transition:0.3s;
+}
+
+.explore::before{
+content:"";
+display:block;
+width:120px;
+height:3px;
+background:#ff3b2f;
+margin-bottom:8px;
+}
+
+/* Hover Effects */
+
+.card:hover img{
+transform:scale(1.08);
+}
+
+.card:hover .card-image::before{
+background:rgba(0,0,0,0.55);
+}
+
+.card:hover .explore{
+opacity:1;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 class="section-title">Perspectives</h1>
+
+<div class="cards">
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<div class="card-label">Articles</div>
+
+<div class="card-image">
+
+<img src="Market500-X-420.jpg">
+
+<div class="card-text">
+Examining the Potential of CDO-as-a-Service for the Lloyd's and London Market
+</div>
+
+<div class="explore">EXPLORE MORE &#9654;</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<div class="card-label">Articles</div>
+
+<div class="card-image">
+
+<img src="Generative-AI-A-Catalyst-for-Data-driven-Growth-Article500-X-420.jpg">
+
+<div class="card-text">
+Generative AI:A Catalyst for Data-Driven Growth
+</div>
+
+<div class="explore">EXPLORE MORE &#9654;</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<div class="card-label">Whitepapers</div>
+
+<div class="card-image">
+
+<img src="Pharma-Analytics-A-Dynamic-Approach-to-Segmentation-Targeting-whitepaper-320-X-340.jpg">
+
+<div class="card-text">
+Pharma Analytics: A Dynamic Approach to Segmentation
+</div>
+
+<div class="explore">EXPLORE MORE &#9654;</div>
+
+</div>
+
+</div>
+
+
+<!-- CARD 4 -->
+
+<div class="card">
+
+<div class="card-label">Whitepapers</div>
+
+<div class="card-image">
+
+<img src="Enterprise-Data-Office-Handbook-320-X-340.jpg">
+
+<div class="card-text">
+Your Guide to Establish &amp; Operationalize a Robust Enterprise Data Office
+</div>
+
+<div class="explore">EXPLORE MORE &#9654;</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="My HTML Portfolio">
+<meta name="keywords" content="HTML, Portfolio, Web Development">
+<meta name="author" content="Your Name">
+
+<title>My HTML Portfolio</title>
+
+<style>
+
+/* ===== Reset ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* ===== Container ===== */
+.container{
+    width:1000px;
+    margin:40px auto;
+    background:#ffffff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== Header ===== */
+h1{
+    text-align:center;
+    margin-bottom:15px;
+    font-size:32px;
+    font-weight:600;
+}
+
+nav{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+nav a{
+    margin:0 20px;
+    text-decoration:none;
+    color:#4a6cf7;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#1d3df2;
+}
+
+/* ===== Section Styling ===== */
+section{
+    margin-top:40px;
+}
+
+h2{
+    margin-bottom:10px;
+    font-size:22px;
+    font-weight:600;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:#e0e0e0;
+    margin-bottom:20px;
+}
+
+/* ===== KEY FEATURES NEW LAYOUT ===== */
+.features-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+}
+
+.features-left{
+    width:55%;
+}
+
+.features-left ul{
+    margin-left:20px;
+    line-height:1.9;
+}
+
+.features-right{
+    width:40%;
+    text-align:center;
+}
+
+.features-right img{
+    width:100%;
+    max-width:300px;
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+.caption{
+    margin-top:8px;
+    font-style:italic;
+    font-size:14px;
+    color:#666;
+}
+
+/* ===== Topics + Resources Layout ===== */
+.topics-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+}
+
+.left-column{
+    width:45%;
+}
+
+.right-column{
+    width:50%;
+}
+
+.left-column ol{
+    margin-left:20px;
+    line-height:1.9;
+}
+
+/* ===== Timeline Table ===== */
+.timeline-title{
+    background:#f1f3ff;
+    padding:8px 12px;
+    font-weight:600;
+    border-radius:6px 6px 0 0;
+    border:1px solid #d9defc;
+}
+
+table{
+    border-collapse:collapse;
+    width:100%;
+    border:1px solid #d9defc;
+}
+
+th{
+    background:#eef1ff;
+    padding:10px;
+    text-align:left;
+}
+
+td{
+    padding:10px;
+    border-top:1px solid #e6e9ff;
+}
+
+/* ===== Resources Styling ===== */
+.resources{
+    margin-top:40px;
+}
+
+.resources ul{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.resources a{
+    color:#4a6cf7;
+    text-decoration:none;
+}
+
+.resources a:hover{
+    text-decoration:underline;
+}
+
+/* ===== Video ===== */
+iframe{
+    border-radius:12px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== Contact Form ===== */
+form{
+    width:450px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+label{
+    font-weight:500;
+}
+
+input[type="text"],
+input[type="email"],
+textarea{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+input:focus,
+textarea:focus{
+    border-color:#4a6cf7;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(74,108,247,0.1);
+}
+
+textarea{
+    height:110px;
+    resize:none;
+}
+
+.checkbox-group{
+    font-size:14px;
+}
+
+button{
+    margin-top:10px;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#4a6cf7;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d3df2;
+}
+
+/* ===== Footer ===== */
+footer{
+    margin-top:50px;
+    padding-top:20px;
+    border-top:1px solid #eee;
+    text-align:center;
+    font-size:14px;
+    color:#777;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:1024px){
+    .container{
+        width:95%;
+        padding:25px;
+    }
+
+    .features-row,
+    .topics-wrapper{
+        flex-direction:column;
+    }
+
+    .features-left,
+    .features-right,
+    form{
+        width:100%;
+    }
+
+    iframe{
+        width:100%;
+        height:250px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>My HTML Portfolio</h1>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Demo</a>
+    <a href="#">Contact</a>
+</nav>
+
+<hr>
+
+<!-- About -->
+<section>
+    <h2>About HTML</h2>
+    <hr>
+    <p>
+        HTML stands for HyperText Markup Language. It is the standard language used to create web pages.
+    </p>
+</section>
+
+<!-- Key Features -->
+<section>
+
+    <div class="features-row">
+
+        <!-- LEFT -->
+        <div class="features-left">
+            <h2>Key Features of HTML</h2>
+            <hr>
+            <ul>
+                <li>Easy to learn</li>
+                <li>Semantic structure</li>
+                <li>Multimedia support</li>
+                <li>Forms and tables</li>
+            </ul>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="features-right">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Laptop and coffee">
+            <div class="caption">Laptop and coffee</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Topics + Resources -->
+<section>
+    <h2>HTML Topics Covered</h2>
+    <hr>
+
+    <div class="topics-wrapper">
+
+        <div class="left-column">
+            <ol>
+                <li>Headings &amp; Sections</li>
+                <li>Lists and Tables</li>
+                <li>Forms and Inputs</li>
+                <li>Media Embeds</li>
+            </ol>
+
+            <div class="resources">
+                <h2>Resources</h2>
+                <hr>
+                <ul>
+                    <li>
+                        <a href="#">MDN Web Docs</a> - HTML Guide<br>
+                        <small>Comprehensive HTML reference</small>
+                    </li>
+                    <li style="margin-top:10px;">
+                        <a href="#">W3Schools</a> - HTML Tutorial<br>
+                        <small><em>Learn HTML basics</em></small>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="timeline-title">Project Timeline</div>
+            <table>
+                <tr>
+                    <th>Phase</th>
+                    <th>Tasks</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>Planning</td>
+                    <td>Research &amp; Outline</td>
+                    <td>1 Week</td>
+                </tr>
+                <tr>
+                    <td>Development</td>
+                    <td>Coding Content</td>
+                    <td>2 Weeks</td>
+                </tr>
+                <tr>
+                    <td>Review</td>
+                    <td>Testing &amp; Fixes</td>
+                    <td>3 Days</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<!-- Demo Video -->
+<section>
+    <h2>Demo Video</h2>
+    <hr>
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/UB1O30fR-EE"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- Contact -->
+<section>
+    <h2>Contact Me</h2>
+    <hr>
+
+    <form>
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name">
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email">
+
+        <label>Message:</label>
+        <textarea placeholder="Write your message..."></textarea>
+
+        <div class="checkbox-group">
+            <input type="checkbox"> Subscribe to newsletter?
+            <input type="checkbox"> Yes
+            <input type="checkbox"> No
+        </div>
+
+        <div class="checkbox-group">
+            Preferred Contact:
+            <input type="checkbox"> Email
+            <input type="checkbox"> Phone
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    © 2024 <strong>My HTML Portfolio</strong> |
+    <a href="mailto:contact@example.com">contact@example.com</a> |
+    Location: Anytown, USA
+</footer>
+
+</div>
+
+</body>
+</html>

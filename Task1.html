@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="My HTML Portfolio">
+<meta name="keywords" content="HTML, Portfolio, Web Development">
+<meta name="author" content="Your Name">
+
+<title>My HTML Portfolio</title>
+
+<style>
+
+/* ===== Reset ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    background-color: white;
+}
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#dcdcdc;
+    color:#222;
+}
+
+/* ===== Container ===== */
+.container{
+    width:1000px;
+    margin:0 auto;
+    padding:20px 40px;
+}
+
+/* ===== Header ===== */
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+nav{
+    text-align:center;
+    margin:10px 0;
+}
+
+nav a{
+    margin:0 18px;
+    color:#3b5f89;
+    text-decoration:underline;
+    font-size:16px;
+}
+
+/* ===== Section Styling ===== */
+section{
+    margin-top:25px;
+}
+
+h2{
+    margin-bottom:8px;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #bdbdbd;
+    margin:8px 0 15px 0;
+}
+
+/* ===== Features Section ===== */
+.features{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.features ul{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.feature-image{
+    text-align:center;
+}
+
+.feature-image img{
+    width:200px;
+    height:auto;
+    border-radius: 5px;
+}
+
+.caption{
+    font-style:italic;
+    margin-top:6px;
+    font-size:14px;
+}
+
+/* ===== Topics Section ===== */
+.topics{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.topics ol{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.timeline-title{
+    background:#e6e6e6;
+    padding:6px 10px;
+    font-weight:bold;
+    border:1px solid #bdbdbd;
+    border-bottom:none;
+}
+
+table{
+    border-collapse:collapse;
+    width:450px;
+}
+
+th, td{
+    border:1px solid #bdbdbd;
+    padding:8px;
+    text-align:left;
+}
+
+th{
+    background:#efefef;
+}
+
+/* ===== Resources ===== */
+.resources ul{
+    margin-left:20px;
+    line-height:1.8;
+}
+
+.resources small{
+    color:#555;
+}
+
+/* ===== Video ===== */
+iframe{
+    margin-top:10px;
+    border:1px solid #ccc;
+}
+
+/* ===== Contact Form ===== */
+form{
+    width:450px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea{
+    width:100%;
+    padding:6px;
+    margin-top:5px;
+    border:1px solid #bdbdbd;
+}
+
+textarea{
+    height:100px;
+}
+
+.checkbox-group{
+    margin-top:10px;
+}
+
+button{
+    margin-top:12px;
+    padding:6px 14px;
+    border:1px solid #999;
+    background:#eee;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ddd;
+}
+
+/* ===== Footer ===== */
+footer{
+    margin-top:30px;
+    text-align:center;
+    font-size:14px;
+    padding-top:10px;
+    border-top:1px solid #bdbdbd;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:1024px){
+    .container{
+        width:95%;
+    }
+
+    .features,
+    .topics{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    table,
+    form{
+        width:100%;
+    }
+
+    .feature-image img{
+        width:100%;
+        max-width:350px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>My HTML Portfolio</h1>
+
+<hr>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Features</a>
+    <a href="#">Demo</a>
+    <a href="#">Contact</a>
+</nav>
+
+<hr>
+
+<!-- About -->
+<section>
+    <h2>About HTML</h2>
+    <hr>
+    <p>
+        HTML stands for HyperText Markup Language. It is the standard language used to create web pages.
+    </p>
+</section>
+
+<!-- Key Features -->
+<section>
+    <h2>Key Features of HTML</h2>
+    <hr>
+
+    <div class="features">
+        <ul>
+            <li>Easy to learn</li>
+            <li>Semantic structure</li>
+            <li>Multimedia support</li>
+            <li>Forms and tables</li>
+        </ul>
+
+        <div class="feature-image">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Laptop and coffee">
+            <div class="caption">Laptop and coffee</div>
+        </div>
+    </div>
+</section>
+
+<!-- Topics -->
+<section>
+    <h2>HTML Topics Covered</h2>
+    <hr>
+
+    <div class="topics">
+
+        <ol>
+            <li>Headings &amp; Sections</li>
+            <li>Lists and Tables</li>
+            <li>Forms and Inputs</li>
+            <li>Media Embeds</li>
+        </ol>
+
+        <div>
+            <div class="timeline-title">Project Timeline</div>
+            <table>
+                <tr>
+                    <th>Phase</th>
+                    <th>Tasks</th>
+                    <th>Duration</th>
+                </tr>
+                <tr>
+                    <td>Planning</td>
+                    <td>Research &amp; Outline</td>
+                    <td>1 Week</td>
+                </tr>
+                <tr>
+                    <td>Development</td>
+                    <td>Coding Content</td>
+                    <td>2 Weeks</td>
+                </tr>
+                <tr>
+                    <td>Review</td>
+                    <td>Testing &amp; Fixes</td>
+                    <td>3 Days</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</section>
+
+<!-- Resources -->
+<section class="resources">
+    <h2>Resources</h2>
+    <hr>
+
+    <ul>
+        <li>
+            <a href="#">MDN Web Docs</a> - HTML Guide<br>
+            <small>Comprehensive HTML reference</small>
+        </li>
+        <li style="margin-top:10px;">
+            <a href="#">W3Schools</a> - HTML Tutorial<br>
+            <small><em>Learn HTML basics</em></small>
+        </li>
+    </ul>
+</section>
+
+<!-- Demo Video -->
+<section>
+    <h2>Demo Video</h2>
+    <hr>
+
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/UB1O30fR-EE"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- Contact -->
+<section>
+    <h2>Contact Me</h2>
+    <hr>
+
+    <form>
+        <label>Name:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Message:</label>
+        <textarea></textarea>
+
+        <div class="checkbox-group">
+            <input type="checkbox"> Subscribe to newsletter?
+            <input type="checkbox"> Yes
+            <input type="checkbox"> No
+        </div>
+
+        <div class="checkbox-group">
+            Preferred Contact:
+            <input type="checkbox"> Email
+            <input type="checkbox"> Phone
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    © 2024 <strong>My HTML Portfolio</strong> |
+    <a href="mailto:contact@example.com">contact@example.com</a> |
+    Location: Anytown, USA
+</footer>
+
+</div>
+
+</body>
+</html>

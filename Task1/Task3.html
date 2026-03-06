@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Camel Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #e6e6e6;
+        }
+
+
+        /* ===== Top Header ===== */
+        header {
+            background-color: #d9d9d9;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-left: 250px;
+            margin-right: 250px;
+        }
+
+        header h1 {
+            font-family: cursive;
+            font-size: 28px;
+            margin: 0;
+        }
+
+        .social-icons i {
+            margin-left: 15px;
+            color: #333;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+
+        /* Layout Container */
+        .main-container {
+            display: flex;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            min-height: 500px;
+        }
+
+        /* Sidebar Navigation */
+        aside {
+            width: 200px;
+            padding: 20px;
+            border-right: 1px solid #eee;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        aside ul li {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        aside ul li.active {
+            background-color: #00bcd4;
+            color: white;
+        }
+
+        .quote {
+            margin-top: 30px;
+            font-size: 13px;
+            font-style: italic;
+            color: #666;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            padding: 30px;
+        }
+
+        h2 {
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* THE LOGOS/SKILLS TABLE */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .skills-table th {
+            background-color: #00bcd4;
+            color: white;
+            padding: 10px;
+            text-align: left;
+            font-size: 12px;
+        }
+
+        .skills-table td {
+            border: 1px solid #eee;
+            padding: 15px;
+            width: 33%;
+            vertical-align: top;
+        }
+
+        /* Exact icon styling to match image 1 */
+        .logo-row {
+            text-align: center;
+            font-size: 26px;
+            color: #222;
+        }
+
+
+        .desc-row {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* Form */
+        .form-group {
+            margin-bottom: 10px;
+        }
+
+        .form-group label {
+            display: inline-block;
+            width: 80px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            border: 1px solid #ccc;
+            padding: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a2e;
+            color: #777;
+            text-align: center;
+            padding: 50px;
+            margin-top: 20px;
+            margin-left: 250px;
+            margin-right: 250px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mr. Camel</h1>
+
+        <div class="social-icons">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+        </div>
+        
+    </header>
+
+    <div class="main-container">
+        <aside>
+            <img src="camel.png" alt="Mr Camel" class="profile-img">
+            <ul>
+                <li class="active">Home</li>
+                <li>Career</li>
+                <li>Contact</li>
+                <li>About</li>
+            </ul>
+            <p class="quote">"Do something important in life. I convert green grass to code."<br><b>- Mr. Camel</b></p>
+        </aside>
+
+        <main>
+            <h2>About Me</h2>
+            <p>I don't look like some handsome horse, but I am a real desert king. I can survive days without water.</p>
+
+            <h2>My Career</h2>
+            <p>I work as a web developer for a company that makes websites for camel businesses.</p>
+
+            <h2>How Can I Help You?</h2>
+            <table class="skills-table">
+                <thead>
+                    <tr>
+                        <th>SKILL 1</th>
+                        <th>SKILL 2</th>
+                        <th>SKILL 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="logo-row">
+                        <td><i class="fas fa-broom"></i></td>
+                        <td><i class="fas fa-archive"></i></td>
+                        <td><i class="fas fa-trailer"></i></td>
+                    </tr>
+                    <tr class="desc-row">
+                        <td>Cleaning kaktus in your backyard</td>
+                        <td>Storing some fat for you</td>
+                        <td>Taking you through the desert</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div style="margin-top: 30px;">
+                <div class="form-group">
+                    <label>Email:</label> <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Mobile:</label> <input type="text">
+                </div>
+                <div class="form-group">
+                    <label>Message:</label><br>
+                    <textarea rows="4" style="width: 300px;"></textarea>
+                </div>
+                <button>Submit</button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        &copy; Copyright Mr. Camel
+    </footer>
+
+</body>
+
+</html>
