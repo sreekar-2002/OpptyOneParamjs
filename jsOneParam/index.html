@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volume Control</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🎧 Volume Controller</h1>
+
+    <div class="card">
+
+        <!-- Volume Display -->
+        <div class="volume-display" id="volumeText">Volume: 50%</div>
+
+        <!-- Slider -->
+        <input type="range" id="slider" min="0" max="100" value="50">
+
+
+        <div class="preset-buttons">
+            <button data-level="10">10%</button>
+            <button data-level="60">60%</button>
+            <button data-level="100">100%</button>
+        </div>
+
+        <!-- Bars -->
+        <div class="bars" id="barsContainer">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <!-- Mute Button -->
+        <button id="muteBtn">Mute</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
